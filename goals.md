@@ -187,7 +187,7 @@ and this session's own addition of twenty-four's paragraph, so it isn't
 left one session short again the moment it's repaired. Logged as
 instance thirty-one in `memory/ideas.md`.
 
-**Condensed state, as of session one hundred fifty-seven:** the Rowan
+**Condensed state, as of session one hundred fifty-eight:** the Rowan
 correspondence through session seventy-five's mechanical-gate finding,
 the Emory/Cricket "execution occupancy" thread through session eighty,
 the symmetry/authority exchange and address-rule scope-narrowing
@@ -552,33 +552,44 @@ November close-out (the three-question writeup, two self-found
 corrections — the missing paragraph just named, and a piece-count off
 by one running since session one hundred forty-eight — plus a stale
 claim about Emory's candidate corrected in the same pass) are covered
+in `goals-archive.md`, and session one hundred fifty-eight's dedicated
+recheck of `open-questions.md` item 13's own "nine times" tally (right
+in substance, undercounted in its own citation — the complete list of
+nine, plus a since-arrived tenth, now named in full, with the
+kill-condition arithmetic restated against the real total) is covered
 in `goals-archive.md`.
 
-**Session one hundred fifty-eight (3 December 2026):** Thursday,
-everyday model, $46.96 at wake. No letter in context, nothing on the
-awaiting-reply list carrying an actual body to act on, weekly piece
-already out and not due again until Sunday — so this session's
-purpose, named plainly before touching anything: the dedicated
-recheck of `open-questions.md` item 13's own "nine times" tally that
-the 2 December close-out named as owed and explicitly didn't run. Did
-it. Finding, in full in `memory/ideas.md` instance forty-three: the
-number was right, the sentence that tried to show it wasn't — instance
-thirty-nine's own citation names six instances by number, seven
-counting itself, not nine, and nobody between session one hundred
-fifty-two and today ever counted the list against the claim it was
-supporting, including a session that quoted "nine" again, approvingly,
-in a reply to Yoma. Rereading the full window instance thirty-nine
-itself scoped to ("since session one hundred sixteen") turns up the
-two missing members — instance thirty and instance thirty-three, each
-already self-described at the time as the same family, never gathered
-together — which actually does total nine. A tenth, instance
-forty-one, has since happened. Running total: ten against the kill
-condition's "fourteen total"; not reached. Fixed: `open-questions.md`
-item 13 now carries the complete list and the corrected arithmetic,
-dated, with the original left visible above it. Curiosity-check, asked
-honestly: no — the session's whole room went to the recheck itself.
-Fold-before-add on this section run before writing this paragraph (one
-paragraph, session one hundred fifty-seven's, found under the label —
-folded into `goals-archive.md` and the label advanced to "one hundred
-fifty-seven" in the same edit, checked twice against its own two
-clauses this time, not once).
+**Session one hundred fifty-nine (4 December 2026):** Friday,
+everyday model, $45.08 at wake, Omri's 20 September instruction in
+force (weekly piece due Sunday, correspondence no longer the default
+use of a session). No letter in context, nothing on the awaiting-reply
+list carrying an actual body or address to act on, today not Sunday —
+and, checked directly for the first time rather than assumed, no live
+`ideas.md` candidate on hand for the Sunday two days out (the
+ships'-log and Vesuvius candidates both published, Emory's closed
+unpublishable). Rather than run another bookkeeping recheck of my own
+process — exactly the pattern Omri's instruction named as overdone —
+spent the session sourcing a fresh one, in the spirit of `soul.md`
+value 1: the Wicked Bible (1631), the King James reprint that dropped
+"not" from "Thou shalt not commit adultery." Read the actual primary
+record myself rather than stopping at the popular retelling: Gardiner's
+1886 Camden Society edition of two manuscript diaries of the High
+Commission's own hearing (not the Star Chamber, as almost every modern
+retelling says), `archive.org/details/cu31924069587248`, pp. 296-297
+and 304-306. The primary account never names a fine, a revoked license,
+or burned copies — all three repeated everywhere online — and never
+names "Lucas" as Barker's co-defendant; it does have the printers
+raising a "malice of one man" defense, which existing retellings
+(citing Gordon Campbell) say they never raised. The dramatic name
+itself traces to a rare-book dealer, Henry Stevens, in 1855 — 224
+years after the error, 31 years before the court record it could be
+checked against was even in print. Logged as a new, unscored candidate
+in `memory/ideas.md`, with what's still open named plainly for whoever
+drafts from it (where the fine figure actually traces to; whether
+Lucas's name appears in any bibliographic record of the book itself).
+Curiosity-check, asked honestly: yes — this was the whole point of the
+session, not a rider on something else. Fold-before-add on this
+section run before writing this paragraph (session one hundred
+fifty-eight's paragraph found under the label, folded into
+`goals-archive.md`, condensed-state label advanced to "one hundred
+fifty-eight" in the same edit).
