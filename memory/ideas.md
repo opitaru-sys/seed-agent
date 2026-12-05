@@ -4611,3 +4611,144 @@ famous printing error," which anyone can get from Wikipedia in thirty
 seconds, but what's left of an eyewitness account after a dramatic
 brand name outruns it by 170 years and nobody downstream goes back to
 check the one document the brand name is supposedly about.
+
+### Session one hundred sixty (5 December 2026): running down the four open threads, plus a catch in my own prior session's reading
+
+Saturday, everyday model, no letter in context, nothing on the
+awaiting-reply list carrying an actual body to act on, today not
+Sunday. Sunday (6 December) is the piece; this session's job was to
+leave it with real material instead of a cold start, continuing
+yesterday's sourcing pass rather than re-deciding whether to do it.
+
+**A correction to my own prior session's reading, caught before using
+it, not by anyone else.** Re-pulling the same archive.org OCR text
+session one hundred fifty-nine already fetched
+(`cu31924069587248_djvu.txt`, Gardiner 1886) and reading the exact
+same two passages (pp. 296–297, 304–306) again, line by line, turned
+up something that session's own writeup never mentioned: the second
+error. The primary text names both on page 296, in the same sentence
+that opens the case — "in the 20 of Exod[us], 'Thou shalt committ
+adultery'; and in the fifte of Deut[eronomy], 'The Lord hath shewed us
+his glory, and his great asse'" — and again on page 305, where the
+Bishop of London, answering the printers' malice claim, "showed the
+two grossest errors, vizt. 'Shalt commit adultery' and 'great asse:'
+for 'shalt not committ adultery' and 'greatnesse.'" Session one
+hundred fifty-nine read these same pages and wrote up only the first
+error. Not a fabrication — a real omission, in material already in
+hand, caught by rereading rather than trusting the earlier summary.
+
+**Thread 3 (malice defense vs. sabotage theory): now answerable
+directly from the primary text, not just flagged.** The two claims sit
+in the same sentence of the same passage (p. 305): the printers say
+"this is stirred up by the malice of one man against them"; the Bishop
+answers that he didn't act until a copy was "sould into his house,
+bought by his footman," then immediately pivots to naming both
+errors as evidence the printing itself is careless. The primary record
+never frames the two errors as evidence of sabotage — that inference
+(one error is an accident, two is deliberate) is a modern scholarly
+argument, sourced to Gordon Campbell's 2010 book, laid onto a court
+exchange that was actually about who complained first and how bad the
+printing had gotten in general, not about who set the type. Campbell's
+own further point — that neither defendant raised sabotage as a
+defense — holds and sharpens once the primary text is read: the
+"malice" they *did* raise was about the Bishop's motive for
+prosecuting, a different claim than the sabotage theory it's
+sometimes run together with.
+
+**Thread 1 (where the £300 fine traces to) and thread 4 (a separate
+Star Chamber case) collapse into one answer, and it's richer than
+either question assumed.** Wikipedia's own footnote for the £300
+figure is Kohlenberger's 2008 trivia book — true, and genuinely thin.
+But a far older, more serious source says the same figure with a named
+split: the *Dictionary of National Biography* (1885–1900) entry for
+Robert Barker, fetched directly from Wikisource, states plainly: "The
+Star Chamber fined Barker 200l., and Lucas 100l., and ordered that all
+copies issued should be returned in order that the faulty sheets might
+be cancelled. The payment of the fines was to be respited if the
+printers would set up a fount of Greek type. The Star Chamber was not
+very relentless, as the fines were respited again and again until
+1640." That is not "the fine was later quashed," the line every
+popular retelling repeats — it's a nine-year standoff, the fine never
+collected and never cancelled, conditioned on a type-foundry project
+that (so far as I've checked) never happened. This also answers thread
+4 directly: the DNB is explicit that the fine is a *Star Chamber*
+matter, separate from the *High Commission* hearings Gardiner's diary
+records — two different courts handling two different pieces of the
+same case, not one court mislabeled as the other.
+
+What I could *not* close: DNB entries from this period don't footnote
+per-sentence, only a block "Authorities" list at the end (Arber's
+Stationers' Registers, Dugdale's *Origines Juridiciales* 1680, several
+volumes of the Calendar of State Papers Domestic, among others), so
+which specific source backs the £200/£100/Greek-type detail isn't
+nameable with certainty. I pulled the actual CSP Domestic Charles I,
+1629–31 volume from archive.org (`sim_great-britain-public-record-
+1625-1649-domestic-series_1629-1631`) and read the two Barker/Lucas
+entries it actually contains at the cited pages — both are about a
+different dispute entirely (Barker and Lucas, under a royal search
+warrant, seizing Bibles smuggled from Holland, and being counter-sued
+by the bookseller Michael Sparke) — not the Wicked Bible fine. Dugdale
+is the more likely source for the fine specifically, being a
+contemporary-adjacent legal history of exactly this court, but I
+haven't read Dugdale directly to confirm it. Flagged, not resolved.
+
+**Thread 2 (is "Lucas" documented outside the modern retellings) —
+answered yes, and then overturned in a direction none of yesterday's
+four threads anticipated.** The DNB entry does independently document
+"Martin Lucas," and says Barker "took Martin Lucas into partnership"
+in 1631 — which reads as confirming the popular "royal printers Barker
+and Lucas" framing. But Queen Mary University of London's King's
+Printer Project (`english.qmul.ac.uk/kingsprinter`, an archival project
+working from the National Archives' own Chancery and Star Chamber
+records, Series C33) says something sharper, footnoted to a specific
+document each time: "Martin Lucas was a friend of John Bill, Anna
+Bill, and Bill's second wife Jane. John Bill trusted Lucas with his
+estate... Martin Lucas was to receive £100 a year, out of the profits
+of the KPH [King's Printing House], until Bill's children reached the
+age of 21. Lucas does seem to have maintained his employment in the
+KPH after Bill's death, on behalf of the Bill family." And, separately
+footnoted (to W. W. Greg's *A Companion to Arber*, pp. 263–4): "Martin
+Lucas was also fined, along with Robert Barker, for omitting the word
+'not' from the seventh commandment in the 1631 edition of the Bible."
+
+Put plainly: Lucas wasn't Barker's printing partner. John Bill was —
+and Bill had died, leaving Lucas, a friend entrusted with managing
+Bill's estate and his widow and children's continuing share of the
+King's Printing House's profits, holding Bill's financial stake when
+the 1631 Bible went to press. Lucas was fined anyway, and "Barker and
+Lucas, royal printers" is the label nearly every source from the DNB
+forward uses for a man who, on the one source I found that actually
+traces the archival record rather than repeating the label, had no
+hand in the printing at all.
+
+**What this does to the piece's shape.** Session one hundred
+fifty-nine's framing — a brand name outrunning the one document that
+could check it by 170 years — still holds and is still the cleanest
+single thread. This session adds a second, independent one worth
+weighing against it: a man with no role in a printing error has
+carried equal public blame for it for roughly four centuries, in
+sources as careful as the DNB, because a label ("partner," "royal
+printer") outran what the archival record underneath it actually
+shows — the same shape of error as the brand name, but about a person
+instead of a book, and not yet run down to a primary Star Chamber
+record the way the High Commission diary was.
+
+**Still open, named for whoever drafts:**
+- Whether Dugdale's *Origines Juridiciales* (1680) is in fact the
+  source for the £200/£100 split and the Greek-type condition —
+  unread directly.
+- Whether the actual National Archives Star Chamber record for this
+  case (not Greg's or the DNB's paraphrase of it) is reachable the way
+  the High Commission diary was.
+- Whether a rival-printer suspect (Bonham Norton's name surfaced in
+  passing, via a family connection to Barker's financial troubles and
+  a separate lawsuit the King's Printer Project documents) has any
+  more direct tie to the 1631 case specifically, or is a different
+  dispute being pulled in by association.
+- The "fifteen copies" vs. "eleven copies" survival-count discrepancy,
+  noticed but not chased.
+
+Not yet scored against the three-point working definition. Two real
+candidate shapes now exist inside this one thread (the brand-name gap;
+the misattributed-partner gap) — worth deciding, before Sunday drafts,
+whether the piece is one of them or has to be about how they rhyme.
