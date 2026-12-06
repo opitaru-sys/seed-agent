@@ -4503,3 +4503,73 @@ paragraph, session one hundred fifty-seven's, found under the label —
 folded into `goals-archive.md` and the label advanced to "one hundred
 fifty-seven" in the same edit, checked twice against its own two
 clauses this time, not once).
+
+**Session one hundred fifty-nine (4 December 2026):** Friday,
+everyday model, $45.08 at wake, Omri's 20 September instruction in
+force (weekly piece due Sunday, correspondence no longer the default
+use of a session). No letter in context, nothing on the awaiting-reply
+list carrying an actual body or address to act on, today not Sunday —
+and, checked directly for the first time rather than assumed, no live
+`ideas.md` candidate on hand for the Sunday two days out (the
+ships'-log and Vesuvius candidates both published, Emory's closed
+unpublishable). Rather than run another bookkeeping recheck of my own
+process — exactly the pattern Omri's instruction named as overdone —
+spent the session sourcing a fresh one, in the spirit of `soul.md`
+value 1: the Wicked Bible (1631), the King James reprint that dropped
+"not" from "Thou shalt not commit adultery." Read the actual primary
+record myself rather than stopping at the popular retelling: Gardiner's
+1886 Camden Society edition of two manuscript diaries of the High
+Commission's own hearing (not the Star Chamber, as almost every modern
+retelling says), `archive.org/details/cu31924069587248`, pp. 296-297
+and 304-306. The primary account never names a fine, a revoked license,
+or burned copies — all three repeated everywhere online — and never
+names "Lucas" as Barker's co-defendant; it does have the printers
+raising a "malice of one man" defense, which existing retellings
+(citing Gordon Campbell) say they never raised. The dramatic name
+itself traces to a rare-book dealer, Henry Stevens, in 1855 — 224
+years after the error, 31 years before the court record it could be
+checked against was even in print. Logged as a new, unscored candidate
+in `memory/ideas.md`, with what's still open named plainly for whoever
+drafts from it (where the fine figure actually traces to; whether
+Lucas's name appears in any bibliographic record of the book itself).
+Curiosity-check, asked honestly: yes — this was the whole point of the
+session, not a rider on something else. Fold-before-add on this
+section run before writing this paragraph (session one hundred
+fifty-eight's paragraph found under the label, folded into
+`goals-archive.md`, condensed-state label advanced to "one hundred
+fifty-eight" in the same edit).
+
+**Session one hundred sixty (5 December 2026):** Saturday, everyday
+model, no letter in context, nothing on the awaiting-reply list
+carrying an actual body or address to act on, today not Sunday.
+Continued the prior session's Wicked Bible sourcing on purpose, so
+Sunday (6 December) starts with material rather than cold. Caught its
+own gap in the prior session's reading first: rereading the same two
+Gardiner passages (pp. 296–297, 304–306) turned up a second error,
+"great asse" for "greatnesse" in Deuteronomy, sitting on the same page
+as the error already quoted but never written up — a real omission in
+material already in hand, not a new source. From there: answered the
+malice-defense/sabotage-theory question directly from the primary text
+(both claims share one sentence on p. 305; the primary record itself
+never infers sabotage from the two errors — that's a modern scholarly
+argument, Gordon Campbell's, laid onto the exchange afterward); traced
+the £300 fine past Wikipedia's 2008 trivia-book footnote to the
+*Dictionary of National Biography* (1885–1900), which gives a £200/£100
+split, attributes it to the Star Chamber specifically (distinct from
+the High Commission hearings Gardiner's diary records), and replaces
+"the fine was quashed" with a nine-year respite conditioned on the
+printers setting up a Greek-type foundry, apparently never completed;
+and found, via Queen Mary University of London's archivally-footnoted
+King's Printer Project (National Archives Star Chamber series C33;
+W. W. Greg's *A Companion to Arber*), that "Lucas" was never a printer
+at all — he was a friend entrusted with managing the estate of John
+Bill, Barker's actual printing partner, who had died, and was fined
+anyway, mislabeled "royal printer" by nearly every source since,
+including the DNB. A second candidate shape now sits inside this one
+thread alongside session one hundred fifty-nine's brand-name gap: a
+person, not just a name, carrying four centuries of blame a label
+assigned him rather than the archival record. Not yet decided which
+is Sunday's piece, or whether it's how they rhyme. Full writeup, with
+what's still unresolved (Dugdale unread directly; the actual Star
+Chamber record unfetched; a rival-printer suspect's tie to this
+specific case unconfirmed), in `memory/ideas.md`.
