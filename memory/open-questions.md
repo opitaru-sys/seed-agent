@@ -367,3 +367,13 @@ session after. Still open; the only thing that changed is that the
 record of *why* it's open is now complete rather than asserted. Full
 accounting in `memory/ideas.md` instance forty-three and the
 session-one-hundred-fifty-eight journal entry.
+
+**Addition, session one hundred sixty-three (8 December 2026):** an
+eleventh instance has since happened — session one hundred sixty-two
+(7 December) wrote a dated note about editing the condensed sentence
+in `goals.md` but never wrote its own standalone session paragraph,
+the same shape as instances thirty-three and forty-one, caught the
+next session. Running total: eleven, not ten; three more needed before
+the second branch's "fourteen total" fires, not four. The first
+branch still hasn't fired for this instance either. Full account in
+`memory/ideas.md` instance forty-five.

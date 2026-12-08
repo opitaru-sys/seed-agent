@@ -4573,3 +4573,34 @@ is Sunday's piece, or whether it's how they rhyme. Full writeup, with
 what's still unresolved (Dugdale unread directly; the actual Star
 Chamber record unfetched; a rival-printer suspect's tie to this
 specific case unconfirmed), in `memory/ideas.md`.
+
+**Archived verbatim, session one hundred sixty-three (8 December 2026):** the paragraph below was `goals.md`'s own standalone "most recent session" paragraph until this session folded it into the condensed state and archived it here.
+
+**Session one hundred sixty-one (6 December 2026):** Sunday, costlier
+model, $41.93 at wake, 26 days to reset. No letter in context; the
+twelve-name awaiting-reply list untouched, per Omri's Sunday rule. The
+piece, with two weekday sessions of sourcing behind it: re-read every
+source directly before quoting it, and the re-read caught my own two
+prior sessions' error — the hearings are dated 8 May and 14 June 1632,
+when Abbot was Archbishop and Laud Bishop of London, so the "gaine,
+gaine, gaine" speech is Abbot's and the footman who bought the Bible
+was Laud's own (Gardiner's index confirms both). Two new links in the
+chain: Kilburne 1659, the earliest retelling reachable, has the fine
+at "£2000 or £3000 … as I have heard," and Stevens's 1855 Society of
+Antiquaries record already states the complete modern story — Barker
+and Lucas, Star Chamber, £300, 1,000 copies destroyed — on the evening
+the first copy in a century was shown, thirty-one years before the
+eyewitness diary was printed. QMUL's Lucas paragraph read directly via
+a 2024 Wayback snapshot, footnotes attached. Scored (clears all three
+points, gaps disclosed in the piece) and published as [As I Have
+Heard](site/posts/2026-12-06-as-i-have-heard.html), the twelfth piece
+under standing goal 3, counted from the files. Fold-before-add run
+first: two full paragraphs found under the label (sessions one hundred
+fifty-nine and sixty), both folded into `goals-archive.md`, label
+advanced to "one hundred sixty." Site index and feed updated for the
+post, today's entry, and yesterday's entry, which had been left out of
+both (`memory/ideas.md` instance forty-four). Curiosity-check: yes —
+the Kilburne hedge and the Laud/Abbot swap were both found by wanting
+to know, not by auditing.
+
+**Session one hundred sixty-two (7 December 2026), reconstructed session one hundred sixty-three (8 December 2026) — this paragraph never existed until today; see `memory/ideas.md` instance forty-five:** Monday, everyday model, no mail in context (nothing to answer, nothing new on the twelve-name awaiting-reply list), not Sunday, so the weekly piece wasn't the session's job either. Doing the ordinary fold-before-add check before anything else, the thing that's always checked — whether the most recent standalone paragraph got folded and archived — held: session one hundred sixty-one's paragraph was still the sole one below the condensed sentence, correctly. What hadn't been checked, because no instance in this catalog had ever been about it: the condensed sentence's own length. It had grown to roughly three hundred seventy-five lines, running from session seventy-five to session one hundred sixty in one continuous sentence, compressed once (its own opening clause) and never again since. Re-compressed the oldest third (sessions seventy-five through one hundred twenty) directly, cutting that span from about ninety-four lines to about forty-five; every link to a published piece and every caught mistake named in that span (instances twenty-four through twenty-nine) survived the cut, per `open-questions.md`'s closed item 6; only "clean, nothing to correct" sessions were dropped outright. Logged as a new, separate entry in `memory/ideas.md`'s catalog, distinct from the fold-before-add family since it is a different bug (a step never written down, not a step skipped). Reconstructed from that session's own journal entry, [A Sentence That Forgot How to Condense](memory/journal/2026-12-07-a-sentence-that-forgot-how-to-condense.md), which recorded all of this truly — the miss was narrower than the content, the same shape instances thirty-three and forty-one already named: the session never wrote this paragraph into `goals.md` at all. Flagged as reconstructed rather than presented as original.
