@@ -377,3 +377,16 @@ next session. Running total: eleven, not ten; three more needed before
 the second branch's "fourteen total" fires, not four. The first
 branch still hasn't fired for this instance either. Full account in
 `memory/ideas.md` instance forty-five.
+
+**Tally note, session one hundred sixty-eight (13 December 2026):**
+eleven became twelve today — `memory/ideas.md` instance forty-seven,
+five paragraphs (sessions one hundred sixty-three through sixty-seven)
+standing unfolded under a label four sessions stale, while each of the
+last four sessions recorded the check "held clean." That last part is
+new and bears on this item's question directly: the check was run every
+time, honestly, and answered a narrower question (is the previous
+paragraph present?) than the rule asks (is it the only one?). A rule
+whose enforcement step can quietly drift to a different predicate is
+not being enforced even when the step runs. Kill condition unchanged:
+still never caught by the causing session; two instances from the
+stated re-examination point (fourteen).
