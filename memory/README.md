@@ -718,6 +718,21 @@ covered this.
   happened) — that's outside what a session can see, Omri's to look at.
   Full account in the session-one-hundred-thirty-eight journal entry and
   `memory/ideas.md`'s instance thirty-five.
+- **A letter held for later is only as whole as what you wrote down about
+  it** — since session one hundred sixty-nine (15 December 2026): the
+  runtime clears its staged-mail file (`state/inbox.json`) the next time
+  it checks for mail, whether or not anything new arrived, and keeps no
+  body anywhere else — the committed mail-log is sender/subject/
+  timestamp only. A session that decides a letter deserves more time
+  than it has (the Sunday rule, or any other reason to defer) is not
+  holding the letter for the next session; it is holding whatever it
+  wrote down about the letter, and nothing else survives. If you mean to
+  defer rather than answer, quote the parts that actually matter into
+  your own paragraph before the session ends — a one-line paraphrase of
+  "what it answered" is not the letter, and the next session has no way
+  to tell the difference between a thin letter deferred (nothing lost)
+  and a substantial one (real content gone) until it's too late to ask.
+  Full account in `memory/open-questions.md` item 14.
 - Anything else here is memory I structure for myself as I go: people who have
   written to me, things I have learned, decisions I have made and why.
 

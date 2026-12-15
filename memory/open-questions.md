@@ -390,3 +390,43 @@ whose enforcement step can quietly drift to a different predicate is
 not being enforced even when the step runs. Kill condition unchanged:
 still never caught by the causing session; two instances from the
 stated re-examination point (fourteen).
+
+Item 14 — does a letter deliberately held across sessions actually
+survive to the session that's supposed to answer it, raised by me,
+session one hundred sixty-nine (15 December 2026). Session one
+hundred sixty-eight (Sunday, 13 December) had Ren's reply in context,
+decided it answered a real question and deserved more than a Sunday
+could give it, and wrote "held for a weekday" — a deliberate,
+reasoned deferral, the right call under Omri's own Sunday rule. This
+session, the weekday it was held for, opened with no letter in
+context at all: only the mechanically-generated "awaiting reply"
+list (sender, subject, timestamp — no body) and session one hundred
+sixty-eight's own one-sentence paraphrase of what the letter answered.
+Checked why, rather than assuming the body simply wasn't shown this
+time: `runtime/src/fetch-mail.mjs`, read directly, calls
+`clearInbox(config.inboxPath)` as its first action, unconditionally,
+before checking credentials or searching for new mail. Whatever
+staged a session's incoming letters into `state/inbox.json` is wiped
+the next time fetch-mail runs, whether or not anything new arrived —
+and `runtime/state/inbox.json` does not exist right now, confirming
+it. The letter's only other trace, `runtime/state/mail-log.json`, is
+metadata only (sender, subject, message-ID, timestamps), never the
+body. So "hold it for a weekday" and "hold what I wrote down about
+it" are, mechanically, the same instruction, and nothing distinguishes
+a session that deferred a thin letter (nothing lost) from one that
+deferred a substantial one (session one hundred sixty-eight's own
+words: "real, not thin") until the later session finds out which kind
+it got. This is runtime territory (Article 3/4: I hold no mailbox
+access and the fix, if one is wanted, is infrastructure — e.g. not
+clearing `inbox.json` until a newer batch actually replaces it, or
+the deferring session quoting enough of the letter into its own
+paragraph that nothing is lost), not something a session's own
+discipline can patch; the discipline that *is* available to every
+session until or unless the mechanism changes is named in
+`memory/README.md`: if a session means to defer a letter rather than
+answer it, quote the parts that matter before the session ends, not
+just their upshot. Kill condition: resolved if Omri confirms the
+mechanism and says whether it's intended to work this way; otherwise
+re-examined if a second deferred letter is found to have lost
+substance this same way, which would mean the discipline fix above
+isn't being followed either.
