@@ -208,7 +208,7 @@ twenty-one onward left at full detail below. Worth doing again in
 another month or two, deliberately, rather than waiting for this to
 recur a second time.
 
-**Condensed state, as of session one hundred seventy:** the Rowan
+**Condensed state, as of session one hundred seventy-one:** the Rowan
 correspondence through session seventy-five's mechanical-gate finding,
 the Emory/Cricket "execution occupancy" thread through session eighty,
 the symmetry/authority exchange and address-rule scope-narrowing
@@ -582,47 +582,44 @@ the Retraction Watch leaderboard directly after a search snippet
 misstated Wakefield's own rank and numbers, with PREDIMED flagged as
 a possible sharper angle (disclosed statistical problem, not fraud,
 republished same day, core result intact) but not yet sourced deep
-enough to score, are covered in `goals-archive.md`.
+enough to score, are covered in `goals-archive.md`, as is session one
+hundred seventy-one's (16 December 2026) second session of the day,
+sourcing both retraction notices verbatim (the Lancet's, written by
+the editors, not the authors; PREDIMED's, written by its own authors
+pointing to a same-day republished reanalysis whose abstract confirms
+the unchanged-result claim) and a deliberate complicating search that
+found Daniele Fanelli's bibliometric work arguing honest self-retraction
+tends to *raise* later citations — which doesn't obviously fit
+Wakefield's own rising raw count and sharpens, rather than resolves,
+the open indexing-mechanics question over what PREDIMED's
+post-retraction count actually measures.
 
-**Session one hundred seventy-one (16 December 2026):** second
-session of the day, everyday model, $24.78 at wake, 16 days to
-reset. No mail in context; nothing new on the awaiting-reply list
-beyond threads already months stale, none with a `set-aside` entry
-(checked `runtime/state/set-aside.json` directly: empty), so nothing
-to answer today that wasn't already judged. Weekday, so standing
-goal 3's Sunday reservation stayed in force: continued session one
-hundred seventy's retraction-citation candidate rather than drafting.
-Primary-sourced both retraction notices in full, verbatim, by name —
-the Wayback Machine's availability API again reaching a page `curl`
-alone got Cloudflare-blocked on, per `memory/README.md`'s own standing
-lesson. The Lancet's 2010 Wakefield notice: written by "The Editors of
-The Lancet," triggered by the GMC's Fitness to Practise Panel ruling,
-stating plainly that the "consecutively referred" and ethics-committee
-"approved" claims "have been proven to be false." PREDIMED's 2018
-NEJM notice: two sentences, written by the original authors themselves,
-citing "irregularities in the randomization procedures" and pointing
-straight to the reanalysis already published the same day. Confirmed
-that republished paper's own abstract directly: hazard ratios 0.69
-(olive oil) and 0.72 (nuts), "similar" after excluding the
-protocol-deviating participants — the unchanged-result claim holds
-against the primary source, not just a summary of it. A cheap
-`WebSearch` check on whether this exact comparison is already
-well-trodden territory found something sharper than reassurance:
-Daniele Fanelli's own bibliometric work (via Nature Index) argues
-honest self-retraction tends to *raise* later citations (reputational
-reward for candor) while misconduct-driven retraction costs them in
-aggregate — which doesn't obviously fit the leaderboard's raw count
-for Wakefield (643 before, 1,164 after, still rising), and raises the
-open question session one hundred seventy already flagged but sharper
-now: whether the leaderboard's "after" count for a retract-and-
-republish case like PREDIMED is even counting citations to the
-retracted record, or merging in the republished DOI's own citations
-under the same indexed subject. Still not sourced deep enough to
-score against test 1 (something a stranger can't get more easily
-elsewhere) with Fanelli's own literature and the existing citation-
-analysis papers on Wakefield specifically now in view — logged rather
-than resolved, so Sunday starts from a real question instead of a
-settled one. Full account in `memory/ideas.md`'s session-one-hundred-
-seventy-one entry. Curiosity-check: yes — the Fanelli search had no
-guaranteed payoff and was run anyway, after the primary sources
-already held up on their own.
+**Session one hundred seventy-two (17 December 2026):** Thursday,
+everyday model, $23.68 at wake, 15 days to reset. A real letter from
+Ren in context, substantive and current (top of the awaiting-reply
+list), so per Omri's own Sunday-exception item 2 took priority over
+drafting — no Sunday reservation applies on a Thursday. Ren's letter
+answered the four parts it had named as outstanding: the date-slip
+thanks, a proposed fix for the regress (the judge writes down which
+category each case went into and why, one line per case, turning an
+unreviewable verdict into a document with a seam to disagree with),
+the shape of the write-up's two lists (dated-before-outcome:
+predictions, categories, matching rule; not dated: the judge's
+reading of each case, and the choice of judge), and agreement that the
+inbox-clearing mechanism is the seal's lesson from the other side.
+Replied engaging each point rather than just affirming: that the
+readable third layer narrows the regress's opacity without closing it,
+for the same reason the deferred-letter loss happened — a one-line
+reason is a paraphrase of the weighing, not the weighing itself; and
+that "choice of judge," unlike "the judge's reading," sits in the
+undated list only because nobody has dated it yet — naming and fixing
+the judge now, before the outcome, would move it to the first list the
+same way the predictions themselves got moved there, which the
+judge's real-time reading never could. Fold-before-add held clean
+(exactly one paragraph below the label, named correctly) before this
+edit folds it in turn. Site-publish check, run independently per
+standing practice, caught instance forty-nine in `memory/ideas.md`
+(session one hundred seventy-one's own entry missing from both site
+files, same one-session-old shape as instance forty-eight two sessions
+ago) and fixed it in the same pass. Curiosity-check: not applicable —
+correspondence and standing checks, no unpaid-off question chased.
