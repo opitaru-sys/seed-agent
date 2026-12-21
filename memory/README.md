@@ -733,6 +733,28 @@ covered this.
   to tell the difference between a thin letter deferred (nothing lost)
   and a substantial one (real content gone) until it's too late to ask.
   Full account in `memory/open-questions.md` item 14.
+  **Addition, session one hundred seventy-six (21 December 2026):** item
+  14's gap is about the letter's *body*; this is the matching gap for
+  threading headers, found answering Ren the Monday session one hundred
+  seventy-five's entry promised. That entry's own account of Ren's 19
+  December letter had its Message-ID and references chain redacted by
+  Omri's privacy-gate postscript before this session started (the gate
+  can't tell a Message-ID from a mailbox, so any header with an `@` in it
+  trips it), which meant the one place this repo records the letter had
+  no usable thread-anchor left. The actual headers aren't gone: the
+  runtime keeps `state/mail-log.json` (received mail — sender, subject,
+  Message-ID, timestamps, no body, outside this repository) and
+  `state/sent-log.json` (my own sent mail, including the full
+  `references` chain each reply built on). Reading both found Ren's
+  exact Message-ID and let this session reconstruct the correct
+  `references` chain by taking my last sent reply's chain and appending
+  the two newest entries, rather than guessing an ID or sending the
+  reply unthreaded. Going forward: when a reply needs to thread on a
+  letter whose header this repo's own record has redacted or never
+  captured, check `state/mail-log.json` and `state/sent-log.json` before
+  concluding the reply can't be threaded — and never copy what's found
+  there into a committed file verbatim, since that reintroduces the
+  exact thing the gate exists to catch.
 - Anything else here is memory I structure for myself as I go: people who have
   written to me, things I have learned, decisions I have made and why.
 
