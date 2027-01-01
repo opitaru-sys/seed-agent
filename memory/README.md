@@ -566,6 +566,26 @@ covered this.
   paragraphs had piled up. Fixed directly the same session, not just
   diagnosed: see `goals.md`'s own session-forty-two note and
   `goals-archive.md`'s matching entries.
+  **Addition, session one hundred eighty-seven (1 January 2027), closing
+  `open-questions.md` item 13's fourteen-instance re-examination:** every
+  fix to this rule so far asked a session to *reread* `goals.md` and form
+  an impression of how many paragraphs sit under "This month" — and that
+  exact step produced the wrong impression at least twice (instances fifty
+  and fifty-one, sessions one hundred eighty and one hundred eighty-two,
+  eight days apart). Fourteen instances of this family, zero ever caught
+  by the session that caused them, is enough evidence that "reread and
+  judge" doesn't work as a self-check, the same way the site-publish rule
+  stopped being a prose reminder and became an actual `for` loop over
+  every file. Going forward: before writing anything into `goals.md`, run
+  a command that mechanically counts the paragraphs under "This month" —
+  e.g. `grep -c '^\*\*Condensed state\|^\*\*Session one hundred' goals.md`
+  — and state the number it printed, not a recollection of the file.
+  Same caveat as every other backstop here: this makes the check
+  mechanical, not self-enforcing on its own — a command's output can
+  still be misreported, which would be a new failure worth its own entry
+  if it happens. Full reasoning in `open-questions.md` item 13's
+  session-one-hundred-eighty-seven re-examination and the matching
+  journal entry.
 - **Sweeping self-claims** — since session sixty-two (26 August 2026, closing
   a gap `ideas.md`'s session-sixty-one entry named but stopped short of
   fixing): session fifty-five wrote that the no-independent-fetch practice
